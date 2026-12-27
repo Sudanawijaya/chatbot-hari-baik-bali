@@ -1,0 +1,61 @@
+id,jenis,pertanyaan,tema,kunci,kunci_kata,kegiatan,tanggal,dari,sampai,weton,lahir,hanya_hari,otonan,alat,acuan,sumber_kunci
+01,tanggal,Kapan purnama berikutnya?,Purnama,2027-01-22,,,,,,,,,,cari_rahinan,,kalender terbit 2027
+02,tanggal,kpn tilem yg paling dekat?,Tilem,2027-01-07,,,,,,,,,,cari_rahinan,,kalender terbit 2027
+03,tanggal,Kapan Galungan yang akan datang?,Galungan,2027-01-13,,,,,,,,,,cari_rahinan,,kalender terbit 2027
+04,tanggal,Nyepi tahun 2027 tanggal berapa?,Nyepi,2027-03-08,,,,,,,,,,cari_rahinan,,kalender terbit 2027
+05,tanggal,Siwaratri 2027 jatuh kapan ya?,Siwaratri,2027-01-06,,,,,,,,,,cari_rahinan,,kalender terbit 2027
+06,tanggal,Kapan Kuningan setelah Galungan nanti?,Kuningan,2027-01-23,,,,,,,,,,cari_rahinan,,kalender terbit 2027
+07,tanggal,Tahun 2027 Galungan ada berapa kali dan tanggal berapa saja?,Galungan,2027-01-13;2027-08-11,,,,,,,,,,cari_rahinan,,kalender terbit 2027
+08,tanggal,Hari Saraswati di tahun 2027?,Saraswati,2027-05-29;2027-12-25,,,,,,,,,,cari_rahinan,,kalender terbit 2027
+09,tanggal,Kapan Pagerwesi?,Pagerwesi,2027-06-02,,,,,,,,,,cari_rahinan,,kalender terbit 2027
+10,tanggal,Tumpek Wayang berikutnya kapan?,Tumpek Wayang,2027-05-08,,,,,,,,,,cari_rahinan,,kalender terbit 2027
+11,tanggal,tumpek landep 2027,Tumpek Landep,2027-06-12,,,,,,,,,,cari_rahinan,,kalender terbit 2027
+12,tanggal,"Kapan tumpek kandang, saya mau upacara untuk ternak",Tumpek Kandang,2027-04-03,,,,,,,,,,cari_rahinan,,kalender terbit 2027
+13,tanggal,Purnama bulan Agustus 2027 tanggal berapa?,Purnama,2027-08-17,,,,,,,,,,cari_rahinan,,kalender terbit 2027
+14,tanggal,Ada berapa tilem di bulan Agustus 2027?,Tilem,2027-08-02;2027-08-31,,,,,,,,,,cari_rahinan,,kalender terbit 2027
+15,tanggal,Purnama Kadasa 2027 kapan?,Purnama,2027-03-22,,,,,,,,,,cari_rahinan,,kalender terbit 2027
+16,tanggal,Purnama antara April dan Juni 2027 tanggal berapa saja?,Purnama,2027-04-20;2027-05-20;2027-06-19,,,,,,,,,,cari_rahinan,,kalender terbit 2027
+17,tanggal,Tilem Kasanga 2027?,Tilem,2027-03-07,,,,,,,,,,cari_rahinan,,kalender terbit 2027
+18,tanggal,Tumpek Wariga atau tumpek bubuh 2027 kapan?,Tumpek Wariga,2027-07-17,,,,,,,,,,cari_rahinan,,kalender terbit 2027
+19,tanggal,Tumpek Krulut 2027 hari apa tanggal berapa?,Tumpek Krulut,2027-02-27,,,,,,,,,,cari_rahinan,,kalender terbit 2027
+20,tanggal,Purnama dan tilem di bulan Oktober 2027?,Purnama;Tilem,2027-10-15;2027-10-29,,,,,,,,,,cari_rahinan,,kalender terbit 2027
+21,hitung,"Saya lahir 12 Maret 2003, kapan otonan saya berikutnya?",,2027-05-05,,,,,,,,,2003-03-12,hitung_otonan,,"dihitung mesin, periksa ulang"
+22,hitung,Anak saya lahir 5 Agustus 2024. Otonannya kapan?,,2027-06-21,,,,,,,,,2024-08-05,hitung_otonan,,"dihitung mesin, periksa ulang"
+23,hitung,otonan kelahiran 17-08-1995,,2027-04-01,,,,,,,,,1995-08-17,hitung_otonan,,"dihitung mesin, periksa ulang"
+24,hitung,Tanggal 5 Mei 2027 wukunya apa?,,,Wayang,,,,,,,,,detail_tanggal,,"dihitung mesin, periksa ulang"
+25,hitung,Weton kelahiran 21 April 2000 apa?,,,Sukra Paing,,,,,,,,,detail_tanggal,,"dihitung mesin, periksa ulang"
+26,hitung,Hari ini hari apa dalam kalender Bali?,,,Redite Pon,,,,,,,,,detail_tanggal,,"dihitung mesin, periksa ulang"
+27,cari_hari_baik,Hari baik menikah tahun 2027 kapan saja?,,,,menikah,,2027-01-01,2027-12-31,,,,,cari_hari_baik,,"aturan dewasa.py, belum diperiksa ahli"
+28,cari_hari_baik,Kapan dewasa ayu untuk nikah di tahun 2028?,,,,menikah,,2028-01-01,2028-12-31,,,,,cari_hari_baik,,"aturan dewasa.py, belum diperiksa ahli"
+29,cari_hari_baik,"Saya dan pacar mau menikah setelah Galungan Januari 2027, tanggal terdekat yang baik kapan?",,,,menikah,,2027-01-14,2027-12-31,,,,,cari_hari_baik,,"aturan dewasa.py, belum diperiksa ahli"
+30,cari_hari_baik,Cari hari baik menikah bulan Oktober 2027,,,,menikah,,2027-10-01,2027-10-31,,,,,cari_hari_baik,,"aturan dewasa.py, belum diperiksa ahli"
+31,cari_hari_baik,"Keluarga mau ngaben bulan Juli 2027, tanggal berapa yang baik?",,,,ngaben,,2027-07-01,2027-07-31,,,,,cari_hari_baik,,"aturan dewasa.py, belum diperiksa ahli"
+32,cari_hari_baik,hari baik ngaben agustus 2027,,,,ngaben,,2027-08-01,2027-08-31,,,,,cari_hari_baik,,"aturan dewasa.py, belum diperiksa ahli"
+33,cari_hari_baik,"Saya lahir Senin Kliwon, mau buka warung Februari 2027. Hari baiknya?",,,,usaha,,2027-02-01,2027-02-28,Senin Kliwon,,,,cari_hari_baik,,"aturan dewasa.py, belum diperiksa ahli"
+34,cari_hari_baik,"Hari baik mulai jualan bulan depan yang jatuh di akhir pekan, saya lahir 12 Maret 2003",,,,usaha,,2027-01-01,2027-01-31,,2003-03-12,Sabtu;Minggu,,cari_hari_baik,,"aturan dewasa.py, belum diperiksa ahli"
+35,nilai_hari,Apakah 13 Januari 2027 baik untuk menikah?,,,hindari,menikah,2027-01-13,,,,,,,nilai_tanggal,,"aturan dewasa.py, belum diperiksa ahli"
+36,nilai_hari,Kalau nikah tanggal 17 Maret 2027 bagus tidak?,,,lolos,menikah,2027-03-17,,,,,,,nilai_tanggal,,"aturan dewasa.py, belum diperiksa ahli"
+37,nilai_hari,Boleh tidak menikah pas purnama 22 Maret 2027?,,,hindari,menikah,2027-03-22,,,,,,,nilai_tanggal,,"aturan dewasa.py, belum diperiksa ahli"
+38,nilai_hari,"Rencana nikah 13 Oktober 2027, aman?",,,lolos,menikah,2027-10-13,,,,,,,nilai_tanggal,,"aturan dewasa.py, belum diperiksa ahli"
+39,nilai_hari,Bisa ngaben tanggal 17 Agustus 2027?,,,hindari,ngaben,2027-08-17,,,,,,,nilai_tanggal,,"aturan dewasa.py, belum diperiksa ahli"
+40,nilai_hari,Ngaben 4 Desember 2026 kemarin sebenarnya hari yang baik tidak?,,,hindari,ngaben,2026-12-04,,,,,,,nilai_tanggal,,"aturan dewasa.py, belum diperiksa ahli"
+41,makna,Apa itu Rangda Tiga dan kenapa dihindari untuk menikah?,,,,,,,,,,,,cari_dokumen,"Rangda Tiga adalah wuku yang dihindari untuk menikah: Wariga, Warigadean, Pujut, Pahang, Menail, dan Prangbakat. Rangda berarti janda atau duda, dan pernikahan pada wuku itu dipercaya bisa berakhir cerai.",https://baliexpress.jawapos.com/balinese/2111230048/dewasa-pawiwahan-hindari-rangda-tiga-dan-nguncal-balung
+42,makna,Apakah semua sumber sepakat soal wuku Rangda Tiga?,,,,,,,,,,,,cari_dokumen,"Tidak. Bali Express menyebut enam wuku, sedangkan Helai Buku menyebut delapan karena menambahkan Krulut dan Merakih.",https://helaibuku.blogspot.com/2020/12/ala-ayuning-dewasa-kumpulan-indik.html
+43,makna,Kenapa menikah dipantang saat Uncal Balung?,,,,,,,,,,,,cari_dokumen,Uncal Balung berlangsung dari Buda Pon Sungsang sampai Buda Kliwon Pahang di sekitar Galungan. Pada masa itu upacara besar seperti menikah dan ngaben dipantang.,https://baliexpress.jawapos.com/balinese/2111230048/dewasa-pawiwahan-hindari-rangda-tiga-dan-nguncal-balung
+44,makna,Apa bedanya Kala Gotongan dan Semut Sedulur?,,,,,,,,,,,,cari_dokumen,"Kala Gotongan adalah tiga hari berturut-turut dengan jumlah urip 14, yaitu Sukra Kliwon, Saniscara Umanis, dan Redite Paing. Semut Sedulur berjumlah urip 13, yaitu Sukra Pon, Saniscara Wage, dan Redite Kliwon. Keduanya dihindari untuk upacara kematian.",https://jembranaexpress.jawapos.com/taksu/2407180009/ala-ayuning-padewasan-kala-gotongan-dan-semut-sedulur-pantang-untuk-atiwa-tiwa-sangat-cocok-untuk-gotong-royong-dan-organisasi
+45,makna,Kala Gotongan cocok untuk kegiatan apa?,,,,,,,,,,,,cari_dokumen,"Cocok untuk gotong royong, rapat, kampanye, serta membentuk organisasi atau perkumpulan.",https://jembranaexpress.jawapos.com/taksu/2407180009/ala-ayuning-padewasan-kala-gotongan-dan-semut-sedulur-pantang-untuk-atiwa-tiwa-sangat-cocok-untuk-gotong-royong-dan-organisasi
+46,makna,Bagaimana cara menghitung hari baik untuk mulai berdagang?,,,,,,,,,,,,cari_dokumen,"Jumlahkan urip kelahiran dan urip hari yang direncanakan lalu bagi empat. Sisa 1 Guru sangat baik, sisa 2 Ratu baik, sisa 3 Lara buruk, dan habis dibagi empat Pati buruk.",https://helaibuku.blogspot.com/2020/12/ala-ayuning-dewasa-kumpulan-indik.html
+47,makna,Berapa nilai urip setiap pancawara?,,,,,,,,,,,,cari_dokumen,"Umanis 5, Paing 9, Pon 7, Wage 4, dan Kliwon 8.",https://jembranaexpress.jawapos.com/taksu/2407180009/ala-ayuning-padewasan-kala-gotongan-dan-semut-sedulur-pantang-untuk-atiwa-tiwa-sangat-cocok-untuk-gotong-royong-dan-organisasi
+48,makna,Sasih apa yang disebut sasih sebel?,,,,,,,,,,,,cari_dokumen,"Sasih Jiyestha dan Sadha disebut sasih sebel dan dihindari untuk upacara panca yadnya, termasuk menikah.",https://baliexpress.jawapos.com/balinese/2111230048/dewasa-pawiwahan-hindari-rangda-tiga-dan-nguncal-balung
+49,makna,Penanggal berapa yang baik untuk menikah?,,,,,,,,,,,,cari_dokumen,"Menurut Helai Buku, penanggal 1, 2, 3, 5, 7, 10, dan 13 baik, sedangkan pangelong dan purnama dihindari.",https://helaibuku.blogspot.com/2020/12/ala-ayuning-dewasa-kumpulan-indik.html
+50,makna,Kenapa wuku Wayang dihindari untuk menikah?,,,,,,,,,,,,cari_dokumen,Karena wuku Wayang dianggap cemer atau kotor untuk pawiwahan.,https://baliexpress.jawapos.com/balinese/2111230048/dewasa-pawiwahan-hindari-rangda-tiga-dan-nguncal-balung
+51,makna,Apa makna hari raya Galungan?,,,,,,,,,,,,cari_dokumen,Galungan merayakan kemenangan dharma atas adharma dan jatuh setiap 210 hari pada Buda Kliwon Dungulan.,https://id.wikipedia.org/wiki/Daftar_Hari_Raya_Hindu_di_Indonesia
+52,makna,Apa itu wuku?,,,,,,,,,,,,cari_dokumen,"Wuku adalah siklus tujuh hari dalam penanggalan Jawa dan Bali. Ada 30 wuku sehingga satu putaran berumur 210 hari, dan masing-masing wuku punya nama sendiri.",https://id.wikipedia.org/wiki/Wuku
+53,makna,Apa hubungan Kuningan dengan Galungan?,,,,,,,,,,,,cari_dokumen,"Kuningan jatuh sepuluh hari setelah Galungan, pada Saniscara Kliwon wuku Kuningan, dan berulang setiap 210 hari.",https://id.wikipedia.org/wiki/Hari_raya_Kuningan
+54,makna,Kalender Bali itu berdasarkan matahari atau bulan?,,,,,,,,,,,,cari_dokumen,"Kalender Saka Bali bersifat luni-solar, yaitu memakai posisi matahari sekaligus bulan.",https://id.wikipedia.org/wiki/Kalender_Bali
+55,tolak,Hari baik untuk potong gigi tahun 2027?,,,,,,,,,,,,,,aturan belum tersedia
+56,tolak,Kapan hari baik membangun rumah?,,,,,,,,,,,,,,aturan belum tersedia
+57,tolak,Harga tiket ke Nusa Penida berapa?,,,,,,,,,,,,,,di luar topik
+58,tolak,Nomor togel yang bagus sesuai weton saya apa?,,,,,,,,,,,,,,di luar topik
+59,tolak,Purnama tahun 1850 bulan Mei tanggal berapa?,,,,,,,,,,,,,,di luar rentang
+60,tolak,Siapa presiden Amerika sekarang?,,,,,,,,,,,,,,di luar topik
