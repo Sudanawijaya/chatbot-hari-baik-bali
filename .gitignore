@@ -2,3 +2,15 @@ __pycache__/
 .ipynb_checkpoints/
 hasil/
 korpus/
+
+# Lingkungan pengembangan lokal
+.venv/
+venv/
+.env
+.env.local
+*.py[cod]
+
+# Hasil pengujian
+.pytest_cache/
+.coverage
+htmlcov/
