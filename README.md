@@ -24,7 +24,11 @@ Tabel ini adalah keluaran mesin kalender, bukan jawaban LLM.
 
 ## Menjalankan
 
-Buka `chatbot-hari-baik-bali.ipynb` di Google Colab dan jalankan dari atas ke bawah. Notebook itu sudah memuat semua kode dan data. Kunci Gemini disimpan di Secrets Colab dengan nama `GOOGLE_API_KEY`.
+[Buka notebook di Google Colab](https://colab.research.google.com/github/Sudanawijaya/chatbot-hari-baik-bali/blob/main/chatbot-hari-baik-bali.ipynb) atau [lihat isinya di GitHub](chatbot-hari-baik-bali.ipynb). Notebook sudah memuat kode dan data.
+
+1. Untuk memakai Gemini, simpan kunci API di menu **Secrets** Colab dengan nama `GOOGLE_API_KEY` dan aktifkan akses untuk notebook ini. Jangan tempel kunci di sel kode.
+2. Jalankan sel dari atas ke bawah.
+3. Coba tanyakan “Kapan Nyepi 2027?” dan bandingkan tanggalnya dengan [contoh hasil mesin](#contoh-hasil-mesin).
 
 Mesin kalender bisa diuji tanpa kunci API dan tanpa memasang pustaka apa pun:
 
